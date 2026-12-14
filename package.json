@@ -12,7 +12,7 @@
     "build": "vite build",
     "prebuild": "npm run validate",
     "preview": "vite preview",
-    "test": "node --test tests/",
+    "test": "node --test",
     "validate": "node scripts/validate-data.mjs",
     "check": "npm run validate && npm test && npm run build"
   },
