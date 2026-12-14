@@ -28,6 +28,21 @@ a la mateixa xarxa:
 npm run dev -- --host
 ```
 
+## Publicació a GitHub Pages
+
+El desplegament és automàtic: cada `push` a `main` (o una execució manual del workflow)
+valida les dades, passa els tests, genera la build i publica `dist/` a GitHub Pages. El
+workflow és a [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+
+Cal activar-ho un sol cop al repositori: **Settings → Pages → Build and deployment →
+Source: GitHub Actions**. A partir d'aquí la pàgina queda a
+<https://agustim.github.io/connectors-angles/>.
+
+No cal cap branca `gh-pages` ni fer la build en local: l'Action fa `npm ci`, `npm run
+validate`, `npm test` i `npm run build`, i penja l'artefacte de `dist/`. Com que la build
+fa servir `base: './'`, també funcionaria en un altre subdirectori o domini. GitHub Pages
+només publica repositoris públics als comptes gratuïts.
+
 ## Com funciona la pràctica
 
 Cada mode (`Amb so` i `Sense so`) té un progrés independent perquè escoltar/reconèixer i traduir

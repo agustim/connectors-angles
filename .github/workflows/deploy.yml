@@ -1,0 +1,58 @@
+name: Desplega a GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Un desplegament a la vegada; no cancel·lem el que ja està publicant-se.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descarrega el codi
+        uses: actions/checkout@v7
+
+      - name: Prepara Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Instal·la les dependències
+        run: npm ci
+
+      - name: Executa els tests
+        run: npm test
+
+      # `prebuild` ja valida el full, l'índex i els MP3 abans de compilar.
+      - name: Valida les dades i genera la build
+        run: npm run build
+
+      - name: Prepara GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Puja l'artefacte de la pàgina
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publica a GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
