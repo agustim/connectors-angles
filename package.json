@@ -1,0 +1,22 @@
+{
+  "name": "connectors-angles-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Practica els connectors i adverbis anglès-català a partir de sources/connectors.txt",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "prebuild": "npm run validate",
+    "preview": "vite preview",
+    "test": "node --test tests/",
+    "validate": "node scripts/validate-data.mjs",
+    "check": "npm run validate && npm test && npm run build"
+  },
+  "devDependencies": {
+    "vite": "^8.4.3"
+  }
+}

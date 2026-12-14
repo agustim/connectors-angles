@@ -1,0 +1,1352 @@
+[
+  {
+    "n": 1,
+    "file": "001-in-the-first-place-first-firstly.mp3",
+    "english": "in the first place, first, firstly",
+    "spoken": "in the first place, first, firstly",
+    "catalan": "en primer lloc",
+    "duration": 4.08,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 2,
+    "file": "002-in-the-second-place-second-secondly.mp3",
+    "english": "in the second place, second, secondly",
+    "spoken": "in the second place, second, secondly",
+    "catalan": "en segon lloc",
+    "duration": 4.2,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 3,
+    "file": "003-next-then-later.mp3",
+    "english": "next / then / later",
+    "spoken": "next, then, later",
+    "catalan": "seguidament, aleshores, més tard",
+    "duration": 3.17,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 4,
+    "file": "004-on-the-one-hand.mp3",
+    "english": "on the one hand",
+    "spoken": "on the one hand",
+    "catalan": "per una banda",
+    "duration": 2.18,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 5,
+    "file": "005-on-the-other-hand.mp3",
+    "english": "on the other hand",
+    "spoken": "on the other hand",
+    "catalan": "per altra banda",
+    "duration": 2.11,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 6,
+    "file": "006-on-the-contrary.mp3",
+    "english": "on the contrary",
+    "spoken": "on the contrary",
+    "catalan": "al contrari, què va!",
+    "duration": 2.09,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 7,
+    "file": "007-at-the-beginning.mp3",
+    "english": "at the beginning",
+    "spoken": "at the beginning",
+    "catalan": "al principi",
+    "duration": 2.09,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 8,
+    "file": "008-at-the-end.mp3",
+    "english": "at the end",
+    "spoken": "at the end",
+    "catalan": "al final",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 9,
+    "file": "009-to-begin-start-with.mp3",
+    "english": "to begin / start with",
+    "spoken": "to begin with, to start with",
+    "catalan": "per començar",
+    "duration": 3.05,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 10,
+    "file": "010-to-finish-with.mp3",
+    "english": "to finish with",
+    "spoken": "to finish with",
+    "catalan": "per acabar",
+    "duration": 2.04,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 11,
+    "file": "011-finally-in-the-end.mp3",
+    "english": "finally / in the end",
+    "spoken": "finally, in the end",
+    "catalan": "finalment",
+    "duration": 2.81,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 12,
+    "file": "012-in-the-meanwhile.mp3",
+    "english": "in the meanwhile",
+    "spoken": "in the meanwhile",
+    "catalan": "mentrestant",
+    "duration": 2.11,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 13,
+    "file": "013-moreover-furthermore-besides.mp3",
+    "english": "moreover, furthermore, besides",
+    "spoken": "moreover, furthermore, besides",
+    "catalan": "a més",
+    "duration": 3.74,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 14,
+    "file": "014-what-is-more-in-addition-apart-from.mp3",
+    "english": "what is more, in addition, apart from",
+    "spoken": "what is more, in addition, apart from",
+    "catalan": "a més a més",
+    "duration": 3.82,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 15,
+    "file": "015-also-too-as-well.mp3",
+    "english": "also, too, as well",
+    "spoken": "also, too, as well",
+    "catalan": "també",
+    "duration": 3.29,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 16,
+    "file": "016-but.mp3",
+    "english": "but",
+    "spoken": "but",
+    "catalan": "però",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 17,
+    "file": "017-however-nevertheless-and-yet.mp3",
+    "english": "however, nevertheless, (and) yet",
+    "spoken": "however, nevertheless, and yet",
+    "catalan": "de tota manera, no obstant això",
+    "duration": 3.58,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 18,
+    "file": "018-even-so-all-the-same.mp3",
+    "english": "even so, all the same",
+    "spoken": "even so, all the same",
+    "catalan": "de tota manera",
+    "duration": 2.98,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 19,
+    "file": "019-otherwise.mp3",
+    "english": "otherwise",
+    "spoken": "otherwise",
+    "catalan": "altrament, si no",
+    "duration": 1.9,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 20,
+    "file": "020-similarly-likewise.mp3",
+    "english": "similarly, likewise",
+    "spoken": "similarly, likewise",
+    "catalan": "igualment, de la mateixa manera",
+    "duration": 2.88,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 21,
+    "file": "021-so-therefore.mp3",
+    "english": "so, therefore",
+    "spoken": "so, therefore",
+    "catalan": "per tant",
+    "duration": 2.33,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 22,
+    "file": "022-in-consequence-consequently.mp3",
+    "english": "in consequence, consequently",
+    "spoken": "in consequence, consequently",
+    "catalan": "per consegüent, com a conseqüència",
+    "duration": 3.17,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 23,
+    "file": "023-as-a-result.mp3",
+    "english": "as a result",
+    "spoken": "as a result",
+    "catalan": "com a resultat",
+    "duration": 2.04,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 24,
+    "file": "024-the-reason-why-svc.mp3",
+    "english": "the reason why SVC",
+    "spoken": "the reason why",
+    "catalan": "el motiu per el que",
+    "duration": 2.14,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 25,
+    "file": "025-the-reason-for-noun.mp3",
+    "english": "the reason for NOUN",
+    "spoken": "the reason for",
+    "catalan": "el motiu d’això",
+    "duration": 2.11,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 26,
+    "file": "026-now.mp3",
+    "english": "now",
+    "spoken": "now",
+    "catalan": "ara bé",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 27,
+    "file": "027-well.mp3",
+    "english": "well",
+    "spoken": "well",
+    "catalan": "doncs",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 28,
+    "file": "028-anyway-anyhow-at-any-rate.mp3",
+    "english": "anyway, anyhow, at any rate",
+    "spoken": "anyway, anyhow, at any rate",
+    "catalan": "de totes maneres",
+    "duration": 3.62,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 29,
+    "file": "029-of-course-naturally.mp3",
+    "english": "of course, naturally",
+    "spoken": "of course, naturally",
+    "catalan": "esclar, naturalment",
+    "duration": 2.69,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 30,
+    "file": "030-after-all.mp3",
+    "english": "after all",
+    "spoken": "after all",
+    "catalan": "al cap i a la fi",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 31,
+    "file": "031-in-fact-really-for-that-matter.mp3",
+    "english": "in fact, really, for that matter",
+    "spoken": "in fact, really, for that matter",
+    "catalan": "realment, de fet, en realitat",
+    "duration": 3.77,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 32,
+    "file": "032-actually.mp3",
+    "english": "actually",
+    "spoken": "actually",
+    "catalan": "de fet, en realitat",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 33,
+    "file": "033-by-the-way-incidentally.mp3",
+    "english": "by the way, incidentally",
+    "spoken": "by the way, incidentally",
+    "catalan": "per cert",
+    "duration": 2.98,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 34,
+    "file": "034-talking-of-about.mp3",
+    "english": "talking of / about",
+    "spoken": "talking of, about",
+    "catalan": "parlant de",
+    "duration": 2.5,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 35,
+    "file": "035-regarding-as-regards-concerning.mp3",
+    "english": "regarding, as regards, concerning",
+    "spoken": "regarding, as regards, concerning",
+    "catalan": "pel que fa a",
+    "duration": 4.01,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 36,
+    "file": "036-with-reference-to.mp3",
+    "english": "with reference to",
+    "spoken": "with reference to",
+    "catalan": "amb referència",
+    "duration": 2.21,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 37,
+    "file": "037-for-example-for-instance.mp3",
+    "english": "for example, for instance",
+    "spoken": "for example, for instance",
+    "catalan": "per exemple",
+    "duration": 3.02,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 38,
+    "file": "038-such-as-like.mp3",
+    "english": "such as / like",
+    "spoken": "such as, like",
+    "catalan": "tal com",
+    "duration": 2.47,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 39,
+    "file": "039-and-so-on-and-so-forth.mp3",
+    "english": "and so on and so forth",
+    "spoken": "and so on and so forth",
+    "catalan": "etcètera",
+    "duration": 2.9,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 40,
+    "file": "040-on-the-whole-in-general-as-a-rule.mp3",
+    "english": "on the whole, in general, as a rule",
+    "spoken": "on the whole, in general, as a rule",
+    "catalan": "en general, com a norma general",
+    "duration": 3.91,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 41,
+    "file": "041-in-some-most-cases.mp3",
+    "english": "in some / most cases",
+    "spoken": "in some cases, in most cases",
+    "catalan": "en alguns / la majoria de casos",
+    "duration": 3.5,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 42,
+    "file": "042-broadly-speaking.mp3",
+    "english": "broadly speaking",
+    "spoken": "broadly speaking",
+    "catalan": "en termes generals",
+    "duration": 2.3,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 43,
+    "file": "043-to-some-extent-to-a-certain-extent.mp3",
+    "english": "to some extent, to a certain extent",
+    "spoken": "to some extent, to a certain extent",
+    "catalan": "fins a un cert punt",
+    "duration": 3.58,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 44,
+    "file": "044-that-is-to-say-i-mean.mp3",
+    "english": "that is to say, I mean",
+    "spoken": "that is to say, I mean",
+    "catalan": "és a dir",
+    "duration": 2.81,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 45,
+    "file": "045-in-other-words-to-put-it-in-another-way.mp3",
+    "english": "in other words, to put it in another way",
+    "spoken": "in other words, to put it in another way",
+    "catalan": "amb altres paraules",
+    "duration": 3.62,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 46,
+    "file": "046-or-rather.mp3",
+    "english": "or rather",
+    "spoken": "or rather",
+    "catalan": "més aviat, més ben dit",
+    "duration": 1.82,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 47,
+    "file": "047-in-conclusion.mp3",
+    "english": "in conclusion",
+    "spoken": "in conclusion",
+    "catalan": "per acabar",
+    "duration": 2.16,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 48,
+    "file": "048-in-summary-in-short-in-brief.mp3",
+    "english": "in summary, in short, in brief",
+    "spoken": "in summary, in short, in brief",
+    "catalan": "resumint, en resum",
+    "duration": 3.77,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 49,
+    "file": "049-at-present.mp3",
+    "english": "at present",
+    "spoken": "at present",
+    "catalan": "avui en dia",
+    "duration": 1.97,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 50,
+    "file": "050-in-the-past-the-future.mp3",
+    "english": "in the past / the future",
+    "spoken": "in the past, the future",
+    "catalan": "en temps passat / futur",
+    "duration": 2.86,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 51,
+    "file": "051-at-times.mp3",
+    "english": "at times",
+    "spoken": "at times",
+    "catalan": "de vegades",
+    "duration": 1.94,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 52,
+    "file": "052-nowadays.mp3",
+    "english": "nowadays",
+    "spoken": "nowadays",
+    "catalan": "avui en dia",
+    "duration": 1.94,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 53,
+    "file": "053-at-all.mp3",
+    "english": "at all",
+    "spoken": "at all",
+    "catalan": "en absolut",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 54,
+    "file": "054-at-first-sight.mp3",
+    "english": "at first sight",
+    "spoken": "at first sight",
+    "catalan": "a primera vista",
+    "duration": 2.23,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 55,
+    "file": "055-at-last.mp3",
+    "english": "at last",
+    "spoken": "at last",
+    "catalan": "per fi",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 56,
+    "file": "056-at-least.mp3",
+    "english": "at least",
+    "spoken": "at least",
+    "catalan": "com a mínim",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 57,
+    "file": "057-at-once.mp3",
+    "english": "at once",
+    "spoken": "at once",
+    "catalan": "de seguida",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 58,
+    "file": "058-at-the-age-of.mp3",
+    "english": "at the age of",
+    "spoken": "at the age of",
+    "catalan": "a l’edat de",
+    "duration": 2.04,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 59,
+    "file": "059-at-the-same-time.mp3",
+    "english": "at the same time",
+    "spoken": "at the same time",
+    "catalan": "a la vegada",
+    "duration": 2.23,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 60,
+    "file": "060-at-war.mp3",
+    "english": "at war",
+    "spoken": "at war",
+    "catalan": "en guerra",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 61,
+    "file": "061-by-accident.mp3",
+    "english": "by accident",
+    "spoken": "by accident",
+    "catalan": "per accident",
+    "duration": 2.04,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 62,
+    "file": "062-by-all-means.mp3",
+    "english": "by all means",
+    "spoken": "by all means",
+    "catalan": "i tant, sisplau",
+    "duration": 2.14,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 63,
+    "file": "063-by-chance.mp3",
+    "english": "by chance",
+    "spoken": "by chance",
+    "catalan": "per casualitat",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 64,
+    "file": "064-by-hand.mp3",
+    "english": "by hand",
+    "spoken": "by hand",
+    "catalan": "a mà",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 65,
+    "file": "065-by-heart.mp3",
+    "english": "by heart",
+    "spoken": "by heart",
+    "catalan": "de memòria",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 66,
+    "file": "066-by-mistake.mp3",
+    "english": "by mistake",
+    "spoken": "by mistake",
+    "catalan": "per equivocació",
+    "duration": 1.97,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 67,
+    "file": "067-by-surprise.mp3",
+    "english": "by surprise",
+    "spoken": "by surprise",
+    "catalan": "per sorpresa",
+    "duration": 1.99,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 68,
+    "file": "068-by-oneself.mp3",
+    "english": "by oneself",
+    "spoken": "by oneself",
+    "catalan": "sol/sola",
+    "duration": 2.06,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 69,
+    "file": "069-in-charge-of.mp3",
+    "english": "in charge of",
+    "spoken": "in charge of",
+    "catalan": "a càrrec de",
+    "duration": 1.97,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 70,
+    "file": "070-in-common.mp3",
+    "english": "in common",
+    "spoken": "in common",
+    "catalan": "en comú",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 71,
+    "file": "071-in-danger.mp3",
+    "english": "in danger",
+    "spoken": "in danger",
+    "catalan": "en perill",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 72,
+    "file": "072-in-debt.mp3",
+    "english": "in debt",
+    "spoken": "in debt",
+    "catalan": "estar endeutat",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 73,
+    "file": "073-in-my-opinion-in-my-view.mp3",
+    "english": "in my opinion / in my view",
+    "spoken": "in my opinion, in my view",
+    "catalan": "segons la meva opinió",
+    "duration": 3.14,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 74,
+    "file": "074-in-particular.mp3",
+    "english": "in particular",
+    "spoken": "in particular",
+    "catalan": "en particular",
+    "duration": 2.09,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 75,
+    "file": "075-in-place-of.mp3",
+    "english": "in place of",
+    "spoken": "in place of",
+    "catalan": "en lloc de",
+    "duration": 1.94,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 76,
+    "file": "076-in-private-in-public.mp3",
+    "english": "in private / in public",
+    "spoken": "in private, in public",
+    "catalan": "en privat / en públic",
+    "duration": 2.86,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 77,
+    "file": "077-in-secret.mp3",
+    "english": "in secret",
+    "spoken": "in secret",
+    "catalan": "en secret",
+    "duration": 1.99,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 78,
+    "file": "078-in-sight.mp3",
+    "english": "in sight",
+    "spoken": "in sight",
+    "catalan": "a la vista",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 79,
+    "file": "079-in-tears.mp3",
+    "english": "in tears",
+    "spoken": "in tears",
+    "catalan": "plorant",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 80,
+    "file": "080-instead-of.mp3",
+    "english": "instead of",
+    "spoken": "instead of",
+    "catalan": "en comptes de",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 81,
+    "file": "081-on-duty-off-duty.mp3",
+    "english": "on duty / off duty",
+    "spoken": "on duty, off duty",
+    "catalan": "de guàrdia",
+    "duration": 2.81,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 82,
+    "file": "082-on-a-journey-trip-excursion-holiday.mp3",
+    "english": "on a journey / trip / excursion / holiday",
+    "spoken": "on a journey, trip, excursion, holiday",
+    "catalan": "de viatge / excursió / vacances",
+    "duration": 4.39,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 83,
+    "file": "083-on-for-business.mp3",
+    "english": "on / for business",
+    "spoken": "on business, for business",
+    "catalan": "de negocis",
+    "duration": 2.95,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 84,
+    "file": "084-on-foot.mp3",
+    "english": "on foot",
+    "spoken": "on foot",
+    "catalan": "a peu",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 85,
+    "file": "085-on-purpose.mp3",
+    "english": "on purpose",
+    "spoken": "on purpose",
+    "catalan": "a posta",
+    "duration": 1.99,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 86,
+    "file": "086-on-time.mp3",
+    "english": "on time",
+    "spoken": "on time",
+    "catalan": "puntualment",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 87,
+    "file": "087-in-time.mp3",
+    "english": "in time",
+    "spoken": "in time",
+    "catalan": "una mica abans de l’hora establerta",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 88,
+    "file": "088-early.mp3",
+    "english": "early",
+    "spoken": "early",
+    "catalan": "d’hora",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 89,
+    "file": "089-soon.mp3",
+    "english": "soon",
+    "spoken": "soon",
+    "catalan": "aviat",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 90,
+    "file": "090-late.mp3",
+    "english": "late",
+    "spoken": "late",
+    "catalan": "tard",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 91,
+    "file": "091-out-of-breath.mp3",
+    "english": "out of breath",
+    "spoken": "out of breath",
+    "catalan": "sense respiració",
+    "duration": 1.99,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 92,
+    "file": "092-out-of-control.mp3",
+    "english": "out of control",
+    "spoken": "out of control",
+    "catalan": "fora de control",
+    "duration": 2.14,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 93,
+    "file": "093-out-of-date.mp3",
+    "english": "out of date",
+    "spoken": "out of date",
+    "catalan": "vell, antic, passat de moda",
+    "duration": 1.92,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 94,
+    "file": "094-out-of-order.mp3",
+    "english": "out of order",
+    "spoken": "out of order",
+    "catalan": "espatllat, avariat",
+    "duration": 1.92,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 95,
+    "file": "095-out-of-place.mp3",
+    "english": "out of place",
+    "spoken": "out of place",
+    "catalan": "fora de lloc",
+    "duration": 2.06,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 96,
+    "file": "096-out-of-practice.mp3",
+    "english": "out of practice",
+    "spoken": "out of practice",
+    "catalan": "desentrenat",
+    "duration": 2.21,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 97,
+    "file": "097-out-of-reach.mp3",
+    "english": "out of reach",
+    "spoken": "out of reach",
+    "catalan": "il·localitzable",
+    "duration": 1.99,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 98,
+    "file": "098-out-of-the-question.mp3",
+    "english": "out of the question",
+    "spoken": "out of the question",
+    "catalan": "impossible, ni parlar-ne",
+    "duration": 2.28,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 99,
+    "file": "099-under-control.mp3",
+    "english": "under control",
+    "spoken": "under control",
+    "catalan": "sota control",
+    "duration": 2.06,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 100,
+    "file": "100-up-to-date.mp3",
+    "english": "up to date",
+    "spoken": "up to date",
+    "catalan": "actualitzat",
+    "duration": 1.94,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 101,
+    "file": "101-in-favour-of.mp3",
+    "english": "in favour of",
+    "spoken": "in favour of",
+    "catalan": "a favor de",
+    "duration": 2.04,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 102,
+    "file": "102-against.mp3",
+    "english": "against",
+    "spoken": "against",
+    "catalan": "en contra de",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 103,
+    "file": "103-except-for-but-for.mp3",
+    "english": "except for / but for",
+    "spoken": "except for, but for",
+    "catalan": "tret de",
+    "duration": 2.95,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 104,
+    "file": "104-in-spite-of-despite.mp3",
+    "english": "in spite of / despite",
+    "spoken": "in spite of, despite",
+    "catalan": "malgrat",
+    "duration": 2.88,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 105,
+    "file": "105-by-means-of.mp3",
+    "english": "by means of",
+    "spoken": "by means of",
+    "catalan": "mitjançant",
+    "duration": 1.94,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 106,
+    "file": "106-according-to.mp3",
+    "english": "according to",
+    "spoken": "according to",
+    "catalan": "segons",
+    "duration": 1.9,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 107,
+    "file": "107-with-the-aim-of.mp3",
+    "english": "with the aim of",
+    "spoken": "with the aim of",
+    "catalan": "amb la finalitat de",
+    "duration": 2.02,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 108,
+    "file": "108-for-fear-of.mp3",
+    "english": "for fear of",
+    "spoken": "for fear of",
+    "catalan": "per por",
+    "duration": 1.99,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 109,
+    "file": "109-in-comparison-with.mp3",
+    "english": "in comparison with",
+    "spoken": "in comparison with",
+    "catalan": "en comparació a",
+    "duration": 2.45,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 110,
+    "file": "110-considering-that.mp3",
+    "english": "considering that",
+    "spoken": "considering that",
+    "catalan": "considerant, en vista de",
+    "duration": 2.23,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 111,
+    "file": "111-thanks-to.mp3",
+    "english": "thanks to",
+    "spoken": "thanks to",
+    "catalan": "gràcies a",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 112,
+    "file": "112-so-far.mp3",
+    "english": "so far",
+    "spoken": "so far",
+    "catalan": "fins ara, fins aquí",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 113,
+    "file": "113-because-of.mp3",
+    "english": "because of",
+    "spoken": "because of",
+    "catalan": "a causa de",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 114,
+    "file": "114-for-this-reason.mp3",
+    "english": "for this reason",
+    "spoken": "for this reason",
+    "catalan": "per aquest motiu",
+    "duration": 2.06,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 115,
+    "file": "115-for-the-following-reasons.mp3",
+    "english": "for the following reasons",
+    "spoken": "for the following reasons",
+    "catalan": "pels motius següents",
+    "duration": 2.62,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 116,
+    "file": "116-in-theory.mp3",
+    "english": "in theory",
+    "spoken": "in theory",
+    "catalan": "en teoria",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 117,
+    "file": "117-in-practice.mp3",
+    "english": "in practice",
+    "spoken": "in practice",
+    "catalan": "a la pràctica",
+    "duration": 1.99,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 118,
+    "file": "118-above-all-especially.mp3",
+    "english": "above all / especially",
+    "spoken": "above all, especially",
+    "catalan": "sobretot",
+    "duration": 2.81,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 119,
+    "file": "119-in-exchange-for.mp3",
+    "english": "in exchange for",
+    "spoken": "in exchange for",
+    "catalan": "a canvi de",
+    "duration": 2.28,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 120,
+    "file": "120-indeed.mp3",
+    "english": "indeed",
+    "spoken": "indeed",
+    "catalan": "efectivament",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 121,
+    "file": "121-no-doubt.mp3",
+    "english": "no doubt",
+    "spoken": "no doubt",
+    "catalan": "sens dubte",
+    "duration": 1.92,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 122,
+    "file": "122-in-the-hope-of.mp3",
+    "english": "in the hope of",
+    "spoken": "in the hope of",
+    "catalan": "amb l’esperança de",
+    "duration": 2.04,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 123,
+    "file": "123-as-far-as-i-know.mp3",
+    "english": "as far as I know",
+    "spoken": "as far as I know",
+    "catalan": "pel que jo sé / pel que tinc entès",
+    "duration": 2.35,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 124,
+    "file": "124-always.mp3",
+    "english": "always",
+    "spoken": "always",
+    "catalan": "sempre",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 125,
+    "file": "125-occasionally.mp3",
+    "english": "occasionally",
+    "spoken": "occasionally",
+    "catalan": "ocasionalment",
+    "duration": 1.9,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 126,
+    "file": "126-frequently.mp3",
+    "english": "frequently",
+    "spoken": "frequently",
+    "catalan": "amb freqüència",
+    "duration": 1.99,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 127,
+    "file": "127-sometimes.mp3",
+    "english": "sometimes",
+    "spoken": "sometimes",
+    "catalan": "de vegades",
+    "duration": 1.92,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 128,
+    "file": "128-never.mp3",
+    "english": "never",
+    "spoken": "never",
+    "catalan": "mai",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 129,
+    "file": "129-seldom.mp3",
+    "english": "seldom",
+    "spoken": "seldom",
+    "catalan": "rarament / gairebé no",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 130,
+    "file": "130-ever.mp3",
+    "english": "ever",
+    "spoken": "ever",
+    "catalan": "alguna vegada",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 131,
+    "file": "131-usually.mp3",
+    "english": "usually",
+    "spoken": "usually",
+    "catalan": "normalment",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 132,
+    "file": "132-often.mp3",
+    "english": "often",
+    "spoken": "often",
+    "catalan": "sovint",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 133,
+    "file": "133-hardly-ever.mp3",
+    "english": "hardly ever",
+    "spoken": "hardly ever",
+    "catalan": "quasi mai",
+    "duration": 1.94,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 134,
+    "file": "134-rarely.mp3",
+    "english": "rarely",
+    "spoken": "rarely",
+    "catalan": "rarament",
+    "duration": 1.87,
+    "engine": "edge-tts",
+    "status": "ok"
+  },
+  {
+    "n": 135,
+    "file": "135-now-and-then.mp3",
+    "english": "now and then",
+    "spoken": "now and then",
+    "catalan": "de tant en tant",
+    "duration": 1.97,
+    "engine": "edge-tts",
+    "status": "ok"
+  }
+]

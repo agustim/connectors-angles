@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.npm-cache/
+.pnpm-store/
+.ttsvenv/
+coverage/
+__pycache__/
+*.pyc
+.DS_Store
+screenshots/

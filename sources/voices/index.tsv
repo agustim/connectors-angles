@@ -1,0 +1,136 @@
+file	english	spoken	catalan	duration_s	engine
+001-in-the-first-place-first-firstly.mp3	in the first place, first, firstly	in the first place, first, firstly	en primer lloc	4.08	edge-tts
+002-in-the-second-place-second-secondly.mp3	in the second place, second, secondly	in the second place, second, secondly	en segon lloc	4.2	edge-tts
+003-next-then-later.mp3	next / then / later	next, then, later	seguidament, aleshores, més tard	3.17	edge-tts
+004-on-the-one-hand.mp3	on the one hand	on the one hand	per una banda	2.18	edge-tts
+005-on-the-other-hand.mp3	on the other hand	on the other hand	per altra banda	2.11	edge-tts
+006-on-the-contrary.mp3	on the contrary	on the contrary	al contrari, què va!	2.09	edge-tts
+007-at-the-beginning.mp3	at the beginning	at the beginning	al principi	2.09	edge-tts
+008-at-the-end.mp3	at the end	at the end	al final	1.87	edge-tts
+009-to-begin-start-with.mp3	to begin / start with	to begin with, to start with	per començar	3.05	edge-tts
+010-to-finish-with.mp3	to finish with	to finish with	per acabar	2.04	edge-tts
+011-finally-in-the-end.mp3	finally / in the end	finally, in the end	finalment	2.81	edge-tts
+012-in-the-meanwhile.mp3	in the meanwhile	in the meanwhile	mentrestant	2.11	edge-tts
+013-moreover-furthermore-besides.mp3	moreover, furthermore, besides	moreover, furthermore, besides	a més	3.74	edge-tts
+014-what-is-more-in-addition-apart-from.mp3	what is more, in addition, apart from	what is more, in addition, apart from	a més a més	3.82	edge-tts
+015-also-too-as-well.mp3	also, too, as well	also, too, as well	també	3.29	edge-tts
+016-but.mp3	but	but	però	1.87	edge-tts
+017-however-nevertheless-and-yet.mp3	however, nevertheless, (and) yet	however, nevertheless, and yet	de tota manera, no obstant això	3.58	edge-tts
+018-even-so-all-the-same.mp3	even so, all the same	even so, all the same	de tota manera	2.98	edge-tts
+019-otherwise.mp3	otherwise	otherwise	altrament, si no	1.9	edge-tts
+020-similarly-likewise.mp3	similarly, likewise	similarly, likewise	igualment, de la mateixa manera	2.88	edge-tts
+021-so-therefore.mp3	so, therefore	so, therefore	per tant	2.33	edge-tts
+022-in-consequence-consequently.mp3	in consequence, consequently	in consequence, consequently	per consegüent, com a conseqüència	3.17	edge-tts
+023-as-a-result.mp3	as a result	as a result	com a resultat	2.04	edge-tts
+024-the-reason-why-svc.mp3	the reason why SVC	the reason why	el motiu per el que	2.14	edge-tts
+025-the-reason-for-noun.mp3	the reason for NOUN	the reason for	el motiu d’això	2.11	edge-tts
+026-now.mp3	now	now	ara bé	1.87	edge-tts
+027-well.mp3	well	well	doncs	1.87	edge-tts
+028-anyway-anyhow-at-any-rate.mp3	anyway, anyhow, at any rate	anyway, anyhow, at any rate	de totes maneres	3.62	edge-tts
+029-of-course-naturally.mp3	of course, naturally	of course, naturally	esclar, naturalment	2.69	edge-tts
+030-after-all.mp3	after all	after all	al cap i a la fi	1.87	edge-tts
+031-in-fact-really-for-that-matter.mp3	in fact, really, for that matter	in fact, really, for that matter	realment, de fet, en realitat	3.77	edge-tts
+032-actually.mp3	actually	actually	de fet, en realitat	1.87	edge-tts
+033-by-the-way-incidentally.mp3	by the way, incidentally	by the way, incidentally	per cert	2.98	edge-tts
+034-talking-of-about.mp3	talking of / about	talking of, about	parlant de	2.5	edge-tts
+035-regarding-as-regards-concerning.mp3	regarding, as regards, concerning	regarding, as regards, concerning	pel que fa a	4.01	edge-tts
+036-with-reference-to.mp3	with reference to	with reference to	amb referència	2.21	edge-tts
+037-for-example-for-instance.mp3	for example, for instance	for example, for instance	per exemple	3.02	edge-tts
+038-such-as-like.mp3	such as / like	such as, like	tal com	2.47	edge-tts
+039-and-so-on-and-so-forth.mp3	and so on and so forth	and so on and so forth	etcètera	2.9	edge-tts
+040-on-the-whole-in-general-as-a-rule.mp3	on the whole, in general, as a rule	on the whole, in general, as a rule	en general, com a norma general	3.91	edge-tts
+041-in-some-most-cases.mp3	in some / most cases	in some cases, in most cases	en alguns / la majoria de casos	3.5	edge-tts
+042-broadly-speaking.mp3	broadly speaking	broadly speaking	en termes generals	2.3	edge-tts
+043-to-some-extent-to-a-certain-extent.mp3	to some extent, to a certain extent	to some extent, to a certain extent	fins a un cert punt	3.58	edge-tts
+044-that-is-to-say-i-mean.mp3	that is to say, I mean	that is to say, I mean	és a dir	2.81	edge-tts
+045-in-other-words-to-put-it-in-another-way.mp3	in other words, to put it in another way	in other words, to put it in another way	amb altres paraules	3.62	edge-tts
+046-or-rather.mp3	or rather	or rather	més aviat, més ben dit	1.82	edge-tts
+047-in-conclusion.mp3	in conclusion	in conclusion	per acabar	2.16	edge-tts
+048-in-summary-in-short-in-brief.mp3	in summary, in short, in brief	in summary, in short, in brief	resumint, en resum	3.77	edge-tts
+049-at-present.mp3	at present	at present	avui en dia	1.97	edge-tts
+050-in-the-past-the-future.mp3	in the past / the future	in the past, the future	en temps passat / futur	2.86	edge-tts
+051-at-times.mp3	at times	at times	de vegades	1.94	edge-tts
+052-nowadays.mp3	nowadays	nowadays	avui en dia	1.94	edge-tts
+053-at-all.mp3	at all	at all	en absolut	1.87	edge-tts
+054-at-first-sight.mp3	at first sight	at first sight	a primera vista	2.23	edge-tts
+055-at-last.mp3	at last	at last	per fi	1.87	edge-tts
+056-at-least.mp3	at least	at least	com a mínim	1.87	edge-tts
+057-at-once.mp3	at once	at once	de seguida	1.87	edge-tts
+058-at-the-age-of.mp3	at the age of	at the age of	a l’edat de	2.04	edge-tts
+059-at-the-same-time.mp3	at the same time	at the same time	a la vegada	2.23	edge-tts
+060-at-war.mp3	at war	at war	en guerra	1.87	edge-tts
+061-by-accident.mp3	by accident	by accident	per accident	2.04	edge-tts
+062-by-all-means.mp3	by all means	by all means	i tant, sisplau	2.14	edge-tts
+063-by-chance.mp3	by chance	by chance	per casualitat	1.87	edge-tts
+064-by-hand.mp3	by hand	by hand	a mà	1.87	edge-tts
+065-by-heart.mp3	by heart	by heart	de memòria	1.87	edge-tts
+066-by-mistake.mp3	by mistake	by mistake	per equivocació	1.97	edge-tts
+067-by-surprise.mp3	by surprise	by surprise	per sorpresa	1.99	edge-tts
+068-by-oneself.mp3	by oneself	by oneself	sol/sola	2.06	edge-tts
+069-in-charge-of.mp3	in charge of	in charge of	a càrrec de	1.97	edge-tts
+070-in-common.mp3	in common	in common	en comú	1.87	edge-tts
+071-in-danger.mp3	in danger	in danger	en perill	1.87	edge-tts
+072-in-debt.mp3	in debt	in debt	estar endeutat	1.87	edge-tts
+073-in-my-opinion-in-my-view.mp3	in my opinion / in my view	in my opinion, in my view	segons la meva opinió	3.14	edge-tts
+074-in-particular.mp3	in particular	in particular	en particular	2.09	edge-tts
+075-in-place-of.mp3	in place of	in place of	en lloc de	1.94	edge-tts
+076-in-private-in-public.mp3	in private / in public	in private, in public	en privat / en públic	2.86	edge-tts
+077-in-secret.mp3	in secret	in secret	en secret	1.99	edge-tts
+078-in-sight.mp3	in sight	in sight	a la vista	1.87	edge-tts
+079-in-tears.mp3	in tears	in tears	plorant	1.87	edge-tts
+080-instead-of.mp3	instead of	instead of	en comptes de	1.87	edge-tts
+081-on-duty-off-duty.mp3	on duty / off duty	on duty, off duty	de guàrdia	2.81	edge-tts
+082-on-a-journey-trip-excursion-holiday.mp3	on a journey / trip / excursion / holiday	on a journey, trip, excursion, holiday	de viatge / excursió / vacances	4.39	edge-tts
+083-on-for-business.mp3	on / for business	on business, for business	de negocis	2.95	edge-tts
+084-on-foot.mp3	on foot	on foot	a peu	1.87	edge-tts
+085-on-purpose.mp3	on purpose	on purpose	a posta	1.99	edge-tts
+086-on-time.mp3	on time	on time	puntualment	1.87	edge-tts
+087-in-time.mp3	in time	in time	una mica abans de l’hora establerta	1.87	edge-tts
+088-early.mp3	early	early	d’hora	1.87	edge-tts
+089-soon.mp3	soon	soon	aviat	1.87	edge-tts
+090-late.mp3	late	late	tard	1.87	edge-tts
+091-out-of-breath.mp3	out of breath	out of breath	sense respiració	1.99	edge-tts
+092-out-of-control.mp3	out of control	out of control	fora de control	2.14	edge-tts
+093-out-of-date.mp3	out of date	out of date	vell, antic, passat de moda	1.92	edge-tts
+094-out-of-order.mp3	out of order	out of order	espatllat, avariat	1.92	edge-tts
+095-out-of-place.mp3	out of place	out of place	fora de lloc	2.06	edge-tts
+096-out-of-practice.mp3	out of practice	out of practice	desentrenat	2.21	edge-tts
+097-out-of-reach.mp3	out of reach	out of reach	il·localitzable	1.99	edge-tts
+098-out-of-the-question.mp3	out of the question	out of the question	impossible, ni parlar-ne	2.28	edge-tts
+099-under-control.mp3	under control	under control	sota control	2.06	edge-tts
+100-up-to-date.mp3	up to date	up to date	actualitzat	1.94	edge-tts
+101-in-favour-of.mp3	in favour of	in favour of	a favor de	2.04	edge-tts
+102-against.mp3	against	against	en contra de	1.87	edge-tts
+103-except-for-but-for.mp3	except for / but for	except for, but for	tret de	2.95	edge-tts
+104-in-spite-of-despite.mp3	in spite of / despite	in spite of, despite	malgrat	2.88	edge-tts
+105-by-means-of.mp3	by means of	by means of	mitjançant	1.94	edge-tts
+106-according-to.mp3	according to	according to	segons	1.9	edge-tts
+107-with-the-aim-of.mp3	with the aim of	with the aim of	amb la finalitat de	2.02	edge-tts
+108-for-fear-of.mp3	for fear of	for fear of	per por	1.99	edge-tts
+109-in-comparison-with.mp3	in comparison with	in comparison with	en comparació a	2.45	edge-tts
+110-considering-that.mp3	considering that	considering that	considerant, en vista de	2.23	edge-tts
+111-thanks-to.mp3	thanks to	thanks to	gràcies a	1.87	edge-tts
+112-so-far.mp3	so far	so far	fins ara, fins aquí	1.87	edge-tts
+113-because-of.mp3	because of	because of	a causa de	1.87	edge-tts
+114-for-this-reason.mp3	for this reason	for this reason	per aquest motiu	2.06	edge-tts
+115-for-the-following-reasons.mp3	for the following reasons	for the following reasons	pels motius següents	2.62	edge-tts
+116-in-theory.mp3	in theory	in theory	en teoria	1.87	edge-tts
+117-in-practice.mp3	in practice	in practice	a la pràctica	1.99	edge-tts
+118-above-all-especially.mp3	above all / especially	above all, especially	sobretot	2.81	edge-tts
+119-in-exchange-for.mp3	in exchange for	in exchange for	a canvi de	2.28	edge-tts
+120-indeed.mp3	indeed	indeed	efectivament	1.87	edge-tts
+121-no-doubt.mp3	no doubt	no doubt	sens dubte	1.92	edge-tts
+122-in-the-hope-of.mp3	in the hope of	in the hope of	amb l’esperança de	2.04	edge-tts
+123-as-far-as-i-know.mp3	as far as I know	as far as I know	pel que jo sé / pel que tinc entès	2.35	edge-tts
+124-always.mp3	always	always	sempre	1.87	edge-tts
+125-occasionally.mp3	occasionally	occasionally	ocasionalment	1.9	edge-tts
+126-frequently.mp3	frequently	frequently	amb freqüència	1.99	edge-tts
+127-sometimes.mp3	sometimes	sometimes	de vegades	1.92	edge-tts
+128-never.mp3	never	never	mai	1.87	edge-tts
+129-seldom.mp3	seldom	seldom	rarament / gairebé no	1.87	edge-tts
+130-ever.mp3	ever	ever	alguna vegada	1.87	edge-tts
+131-usually.mp3	usually	usually	normalment	1.87	edge-tts
+132-often.mp3	often	often	sovint	1.87	edge-tts
+133-hardly-ever.mp3	hardly ever	hardly ever	quasi mai	1.94	edge-tts
+134-rarely.mp3	rarely	rarely	rarament	1.87	edge-tts
+135-now-and-then.mp3	now and then	now and then	de tant en tant	1.97	edge-tts
