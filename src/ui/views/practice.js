@@ -201,6 +201,7 @@ function renderFeedback({
 }) {
   const { correct, dontKnow, fields, result } = feedback;
   const tone = correct ? 'correct' : dontKnow ? 'reveal' : 'incorrect';
+  const mastered = Boolean(result?.mastered);
   const title = correct
     ? 'Molt bé!'
     : dontKnow
@@ -208,8 +209,12 @@ function renderFeedback({
       : 'Gairebé!';
   const subtitle = correct
     ? feedback.accentWarning
-      ? 'Correcte, però vigila els accents.'
-      : 'Ho tens. Aquest connector tornarà a sortir més endavant.'
+      ? mastered
+        ? 'Correcte, però vigila els accents. Ja està dominat en aquesta pràctica.'
+        : 'Correcte, però vigila els accents.'
+      : mastered
+        ? 'Ho tens. Aquest connector ja està dominat en aquesta pràctica.'
+        : 'Ho tens. Aquest connector tornarà a sortir més endavant.'
     : dontKnow
       ? 'Has demanat la resposta. Compta com a error i el connector tornarà a sortir.'
       : 'La targeta tornarà a sortir més endavant.';

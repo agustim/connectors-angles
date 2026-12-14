@@ -6,13 +6,13 @@
   --surface-2: #f0ece3;
   --inset: #faf7f1;
   --text: #1f2933;
-  --muted: #667085;
+  --muted: #5b6472;
   --line: #e4ded2;
   --primary: #0f766e;
   --primary-strong: #0b5f59;
   --primary-soft: #d8f3ee;
   --on-primary: #ffffff;
-  --accent: #b45309;
+  --accent: #9a3f06;
   --accent-soft: #fdf0c9;
   --success: #15803d;
   --success-soft: #dcfce7;
@@ -292,6 +292,12 @@ a {
 
 .button.ghost:hover {
   background: var(--surface-2);
+}
+
+.button.ghost.small.is-active {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
 }
 
 .button.danger {

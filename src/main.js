@@ -7,6 +7,7 @@ function renderFatal(error) {
 
   const box = document.createElement('div');
   box.className = 'fatal';
+  box.setAttribute('role', 'alert');
 
   const title = document.createElement('h1');
   title.textContent = "No s'ha pogut carregar la pràctica";
@@ -19,7 +20,13 @@ function renderFatal(error) {
   hint.textContent =
     'Comprova que sources/connectors.txt i sources/voices/index.json coincideixin i que els MP3 hi siguin.';
 
-  box.append(title, message, hint);
+  const reload = document.createElement('button');
+  reload.type = 'button';
+  reload.className = 'button primary';
+  reload.textContent = 'Recarrega';
+  reload.addEventListener('click', () => window.location.reload());
+
+  box.append(title, message, hint, reload);
   root.replaceChildren(box);
 }
 

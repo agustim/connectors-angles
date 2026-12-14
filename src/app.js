@@ -43,6 +43,12 @@ export function createApp({ root, catalog, storage = getDefaultStorage() }) {
 
   audio.setRate(progress.settings.slowAudio ? 0.75 : 1);
 
+  // Si el progrés s'ha hagut de reiniciar (versió, fingerprint o dades
+  // corruptes), desa l'estat net de seguida perquè l'avís no es repeteixi.
+  if (loaded.notice && storageRef && storageAvailable) {
+    saveProgress(storageRef, progress);
+  }
+
   function summaries() {
     return {
       audio: summarizeTrack(progress, 'audio', catalog),

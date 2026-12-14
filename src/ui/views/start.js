@@ -50,7 +50,7 @@ function modeCard({ track, summary, onStart, onErrors }) {
       progressBar(
         summary.mastered,
         summary.total,
-        `Progrés de ${copy.title.toLowerCase()}`,
+        `Progrés de la pràctica «${copy.title}»`,
       ),
     ),
     h(
